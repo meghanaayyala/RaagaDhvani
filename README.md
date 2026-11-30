@@ -47,8 +47,6 @@ The analysis folder holds the work behind the models in `app/models/`:
 - a grid search over LSTM sizes, activations, optimisers and epochs,
 - an evaluation script that follows the thesis protocol, and its output.
 
-In the evaluation, the generation models were far less accurate than the thesis reports, and the classification test
-was too small to be meaningful. The analysis folder's README (`analysis/README.md`) gives the numbers and the reasons.
 
 ## Setup and running
 

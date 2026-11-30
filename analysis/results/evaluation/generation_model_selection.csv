@@ -1,0 +1,5 @@
+candidate,raga,selected,val_mse_rounded
+"grid_best (16 LSTM, 8 dense, tanh, 500 epochs)",Shankarabharanam,True,12.2425
+"app_model (50 LSTM, 8 dense, relu, 1000 epochs)",Shankarabharanam,False,14.1936
+"grid_best (16 LSTM, 8 dense, tanh, 500 epochs)",Bhavapriya,False,20.2243
+"app_model (50 LSTM, 8 dense, relu, 1000 epochs)",Bhavapriya,True,11.5074

@@ -31,11 +31,11 @@ or wrong and shows a progress bar.
 
 
 ### Pictures - Raaga Classifier and Music Tutor
-![Classify your song](docs/screenshots/classify.png)
+![Classify your song](app/docs/screenshots/classify.png)
 
-![Music Tutor: partial match](docs/screenshots/tutor_partial.png)
+![Music Tutor: partial match](app/docs/screenshots/tutor_partial.png)
 
-![Music Tutor: all notes matched](docs/screenshots/tutor_matched.png)
+![Music Tutor: all notes matched](app/docs/screenshots/tutor_matched.png)
 
 The app's README (`app/README.md`) describes each step in more detail, with the thesis figures.
 

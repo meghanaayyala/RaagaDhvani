@@ -29,6 +29,14 @@ characteristics.
 expected notes and a guide recording. You upload your own recording of the exercise. The page marks each note as correct
 or wrong and shows a progress bar.
 
+
+### Pictures - Raaga Classifier and Music Tutor
+![Classify your song](docs/screenshots/classify.png)
+
+![Music Tutor: partial match](docs/screenshots/tutor_partial.png)
+
+![Music Tutor: all notes matched](docs/screenshots/tutor_matched.png)
+
 The app's README (`app/README.md`) describes each step in more detail, with the thesis figures.
 
 ## Analysis (`analysis/`)
